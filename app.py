@@ -75,7 +75,7 @@ with gr.Blocks(title="ZentroMart voice support · Team Dstonks") as demo:
         send = gr.Button("Send", variant="primary")
         reset = gr.Button("New call")
     details = gr.Markdown()
-    gr.Markdown("<sub>Team Dstonks (Shreshtha) · VoiceOps 2026 capstone, IIT Guwahati Consulting & Analytics Club × "
+    gr.Markdown("<sub>Team Dstonks (Shreshtha and Anklesh) · VoiceOps 2026 capstone, IIT Guwahati Consulting & Analytics Club × "
                 "Gnani.ai · Speech: Gnani STT and TTS · Language model: Gemini</sub>")
     outputs = [chatbot, reply_audio, details, agent_state, chat_state, mic, typed]
     send.click(turn, [mic, typed, agent_state, chat_state], outputs)

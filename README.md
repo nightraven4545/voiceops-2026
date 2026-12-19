@@ -22,7 +22,7 @@ Repository: [github.com/nightraven4545/voiceops-2026](https://github.com/nightra
 ## In short
 
 - **What it is:** a phone-style support agent for **ZentroMart**, a fictional Indian online store selling groceries and electronics. Callers speak a question; the agent answers from the store's return, refund, delivery, cancellation and warranty policies; it looks up their order once they prove who they are; and it hands over to a human with a ticket when the policy says a person must decide.
-- **Who built it:** Team Dstonks (Shreshtha), for the **VoiceOps 2026 capstone** of the LLM & Generative AI course by the **IIT Guwahati Consulting & Analytics Club × Gnani.ai**.
+- **Who built it:** Team Dstonks ([Shreshtha](https://github.com/nightraven4545) and [Anklesh](https://github.com/DogInfantry)), for the **VoiceOps 2026 capstone** of the LLM & Generative AI course by the **IIT Guwahati Consulting & Analytics Club × Gnani.ai**.
 - **How well it works on the dataset's practice set:**
   - **96%** of 52 single questions fully correct, against **15%** for a prompt-only LLM
   - **98%** of 96 conversation turns fully correct
@@ -227,7 +227,7 @@ No. All customers, orders and policies come from the synthetic ZentroMart datase
 
 ## Credits
 
-- Built for the **VoiceOps 2026 capstone** of the LLM & Generative AI course, **IIT Guwahati Consulting & Analytics Club × Gnani.ai**, by **Team Dstonks (Shreshtha)**. This is an unofficial student project, not an official product of IIT Guwahati or Gnani.ai.
+- Built for the **VoiceOps 2026 capstone** of the LLM & Generative AI course, **IIT Guwahati Consulting & Analytics Club × Gnani.ai**, by **Team Dstonks** ([Shreshtha](https://github.com/nightraven4545) and [Anklesh](https://github.com/DogInfantry)). This is an unofficial student project, not an official product of IIT Guwahati or Gnani.ai.
 - Speech: Gnani.ai `gnani-vachana` SDK and REST API (Prisma STT, Timbre v2.5 TTS).
 - Language model: Google Gemini `gemini-3.1-flash-lite` through its OpenAI-compatible API (`openai` client).
 - Retrieval: `intfloat/multilingual-e5-small` via `sentence-transformers`, and `bm25s`.
